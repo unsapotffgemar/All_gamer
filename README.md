@@ -1,26 +1,54 @@
-# ALL GAMER – Personal Link Website
+<div align="center">
 
-यह एक सिंगल-फ़ाइल वेबसाइट है। फ़ोटो, आवाज़ें और आइकन सब `index.html` के अंदर ही जुड़े हैं,
-इसलिए इसे होस्ट करने के लिए किसी बिल्ड या सर्वर की ज़रूरत नहीं।
+<img src="assets/images/profile.jpg" alt="ALL GAMER" width="200" style="border-radius:50%">
 
-## GitHub Pages पर चालू करने के स्टेप
-1. https://github.com पर लॉग-इन करके **New repository** बनाएँ (नाम जैसे `all-gamer`, **Public** रखें)।
-2. रिपॉज़िटरी में **Add file → Upload files** दबाएँ।
-3. इस ज़िप को खोलकर उसके अंदर की सारी फ़ाइलें और फ़ोल्डर (`index.html`, `assets`, `README.md`) खींचकर डाल दें।
-   ध्यान रहे: `index.html` रिपॉज़िटरी की सबसे ऊपरी (root) जगह पर होनी चाहिए, किसी फ़ोल्डर के अंदर नहीं।
-4. नीचे **Commit changes** दबाएँ।
-5. **Settings → Pages** में जाएँ। **Source** में *Deploy from a branch* चुनें, **Branch** में `main` और `/ (root)` चुनकर **Save** दबाएँ।
-6. 1–2 मिनट बाद आपकी साइट यहाँ खुलेगी: `https://आपका-यूज़रनेम.github.io/रिपॉज़िटरी-का-नाम/`
+# 🎮 ALL GAMER
 
-(अगर रिपॉज़िटरी का नाम `आपका-यूज़रनेम.github.io` रखें, तो साइट सीधे `https://आपका-यूज़रनेम.github.io/` पर खुलेगी।)
+**Funny & Comedy Gaming Creator**
 
-## बाद में बदलाव करने हों तो
-- `index.html` को किसी टेक्स्ट एडिटर में खोलें।
-- **UPI ID / नाम / रकम:** फ़ाइल में `window.SUPPORT` वाली लाइन खोजें और वहीं बदलें।
-- **सोशल लिंक:** `CONNECT WITH ME` वाले हिस्से में हर कार्ड का `href` बदलें।
-- GitHub पर फ़ाइल खोलकर ✏️ (Edit) दबाकर भी बदल सकते हैं। Commit के बाद साइट कुछ मिनट में अपडेट हो जाती है।
+*Gaming, मस्ती और ढेर सारी कॉमेडी!*
 
-## `assets` फ़ोल्डर
-इसमें फ़ोटो और आवाज़ों की अलग कॉपी बैकअप के लिए रखी है (`profile.jpg`, `sounds/*.mp3`)।
-साइट इनके बिना भी पूरी चलती है, क्योंकि ये `index.html` में पहले से जुड़ी हैं।
-अगर आवाज़ या फ़ोटो बदलनी हो तो मुझसे नई फ़ाइल के साथ कहिए, मैं `index.html` अपडेट करके दे दूँगा।
+</div>
+
+---
+
+## About
+
+ALL GAMER creates funny and comedy gaming videos and live streams. This repository is the official link website of the channel, bringing all of the creator's channels and social accounts together in one place.
+
+## 🔗 Connect With Me
+
+| Platform | Name | Link |
+|---|---|---|
+| ▶️ **YouTube – Channel 1** | ALL GAMER FF2 | [youtube.com/@ALL-GAMER-FF2](https://www.youtube.com/@ALL-GAMER-FF2) |
+| ▶️ **YouTube – Channel 2** | ALL GAMER LIVE2 | [youtube.com/@all-gamer-live2](https://www.youtube.com/@all-gamer-live2) |
+| 📘 **Facebook** | UnSapotff Gamer | [Open profile](https://www.facebook.com/share/1CH5TwPzTE/) |
+| 📸 **Instagram** | All Gamer | [instagram.com/nirbhay.984](https://www.instagram.com/nirbhay.984?cnvx=MXQwaDBqNTMzMzczOA==) |
+| 💬 **WhatsApp Channel** | All Gamer | [Join channel](https://whatsapp.com/channel/0029Va9LdTrDJ6H0xOAyBZ1i) |
+| 🎧 **Discord** | All Gamer Community | [Join server](https://discord.gg/TCphDXaAG) |
+
+## 🌐 The Website
+
+- Every social account in its own card, with its logo and a click sound
+- Animated profile picture with sound
+- Sound ON/OFF switch
+- A **DON'T TOUCH** button that shakes the page, and collapses the whole website when pressed five times quickly
+- A "Support me" button with a UPI QR code
+- Works on phones, tablets and desktops
+
+## 📂 Repository
+
+| File | Description |
+|---|---|
+| `index.html` | The complete website |
+| `assets/` | Profile photo and sound files |
+
+---
+
+<div align="center">
+
+© ALL GAMER · Made for gamers, with fun. 🎮
+
+<sub>QR generation: QRCode for JavaScript (MIT) · Icons: Font Awesome Free (CC BY 4.0)</sub>
+
+</div>
